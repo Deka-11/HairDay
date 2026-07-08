@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Catamaran:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-yellow-light: #DBC170;
+  --color-yellow: #B9952E;
+  --color-yellow-dark: #846F2E;
+  --color-gray-50: #F5F4F5;
+  --color-gray-100: #B2AFB6;
+  --color-gray-200: #98959D;
+  --color-gray-300: #7A767F;
+  --color-gray-400: #4A4853;
+  --color-gray-500: #34323A;
+  --color-gray-600: #2A2830;
+  --color-gray-700: #22212A;
+  --color-gray-800: #1B1A22;
+  --color-gray-900: #15141C;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: 'Catamaran', sans-serif;
+}
+
+body {
+  background-color: var(--color-gray-900);
+  color: #fff;
+  font-family: 'Catamaran', sans-serif;
+  margin: 0;
+}
+
+/* Typography */
+.title-lg {
+  font-size: 32px;
+  line-height: 24px;
+  font-weight: 700;
+}
+
+.title-md {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 700;
+}
+
+.title-sm {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 700;
+}
+
+.text-md {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+.text-sm {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+}
+
+.date-field {
+  color-scheme: dark;
+}
+
+.date-field::-webkit-datetime-edit {
+  color: #b2afb6;
+}
+
+.date-field::-webkit-calendar-picker-indicator {
+  opacity: 0;
+}
